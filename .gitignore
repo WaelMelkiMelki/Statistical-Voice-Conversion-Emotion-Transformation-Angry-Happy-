@@ -1,5 +1,4 @@
 # Ignorer les dossiers de données lourds
-Dataset/
 cache_feats/
 conversion_complete_results/
 test_reversibility_output/
